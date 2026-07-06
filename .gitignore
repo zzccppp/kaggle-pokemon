@@ -1,0 +1,18 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local competition data and generated artifacts.
+data/raw/
+data/extracted/
+*.tar.gz
+result*.html
+debug*.json
+
+# Local editor and OS state.
+.DS_Store
+.idea/
+.vscode/
+
