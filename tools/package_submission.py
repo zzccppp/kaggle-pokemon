@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "submission.tar.gz"
-INCLUDE_FILES = ["main.py", "deck.csv"]
+INCLUDE_FILES = ["main.py", "policy.py", "deck.csv"]
 INCLUDE_DIRS = ["cg"]
 
 

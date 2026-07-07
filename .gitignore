@@ -16,3 +16,4 @@ debug*.json
 .idea/
 .vscode/
 
+logs
